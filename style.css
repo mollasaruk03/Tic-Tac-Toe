@@ -1,0 +1,120 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  
+}
+body{
+  height: 100vh;
+  width: 100vw;
+  background-color: #e9d8a6ff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+main{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.score{
+  text-align: center;
+  height:8vh;
+  width: 100vw;
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: #ca6702ff;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.turn-box{
+  display: flex;
+  justify-content: center;
+  height: 8vh;
+  width: 100vw;
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: #ca6702ff;
+}
+
+.game-container{
+  height: 95vw;
+  width: 95vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid #005f73ff;
+  border-radius: 10px;
+}
+.game{
+  height: 90vw;
+  width: 90vw;
+  display: grid;
+  gap: 15px;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.cell {
+  border-radius: 10px;
+  border: 2px solid #555;
+  background-color: transparent;
+  font-size: 5rem;
+  font-weight: bold;
+  color: #bb3e03ff;
+  filter: brightness(80%);
+}
+
+
+.btn-container{
+  height: 20vh;
+  width: 100vw;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.btn{
+  height: 6vh;
+  width: 40vw;
+  border-radius: 5px;
+  background-color: #dda15eff;
+  filter: brightness(90%);
+  color: #9b2226ff;
+  font-weight: 600;
+  font-size: 1em;
+}
+
+
+.win-msg{
+  font-size: 1.2rem;
+  font-weight: 800;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  color: #bb3e03ff;
+  background-color:  #dda15eff;
+  height: 5vh;
+  width: 65vw;
+  border: 2px solid #555;
+  border-radius: 10px;
+}
+.highlight{
+  background-color: #e9d8a6ff;
+  filter: brightness(80%);
+}
+
+.turnx{
+  height: 10px;
+  width: 17px;
+  color: #963202;
+  margin-left: 6px;
+}
+.ink-blue{
+  color: #0000ffff;
+}

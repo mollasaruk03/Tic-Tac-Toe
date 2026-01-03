@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic-Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="show">
+    <!--score board-->
+    <div class="score">
+      <div class="x-wins">
+        <p>X-wins</p>
+        <div>0</div>
+      </div>
+      <div class="o-wins">
+        <p>O-wins</p>
+        <div>0</div>
+      </div>
+      <div class="draw">
+        <p>Draw</p>
+        <div>0</div>
+      </div>
+    </div>
+    
+    <!--turn box-->
+    <div class="turn-box">
+      <p>Turn:</p>
+      <p class="turnx">X</p>
+      <p>-player</p>
+    </div>
+    
+    <!--game container-->
+    <div class="game-container">
+      <div class="game">
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+      </div>
+    </div>
+    
+    <!--control button-->
+    <div class="btn-container">
+      <button class="btn" id="new-game-btn">New Game</button>
+      <button class="btn" id="reset-btn">Reset Game</button>
+    </div>
+  </main>
+  <div class="win-msg">
+    Congratulations!
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
